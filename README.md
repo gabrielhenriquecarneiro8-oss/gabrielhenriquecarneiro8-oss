@@ -14,3 +14,6 @@ Estou desenvolvendo minhas habilidades em programação e tecnologia, focando in
 * Python 3 — Mundo 1 (Curso em Vídeo)
 * Python 3 — Mundo 2 (Curso em Vídeo)
 * MySQL (Curso em Vídeo)
+
+## Objetivos
+Busco minha primeira oportunidade profissional na área de Tecnologia da Informação, onde possa desenvolver minhas habilidades técnicas, adquirir experiência prática e ampliar meus conhecimentos. Tenho disposição para aprender novas tecnologias, enfrentar desafios e colaborar com a equipe, contribuindo para o desenvolvimento de soluções e para os objetivos da empresa.
