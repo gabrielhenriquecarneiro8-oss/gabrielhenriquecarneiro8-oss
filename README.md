@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá! Meu nome é Gabriel.
+Sou estudante de Análise e Desenvolvimento de Sistemas, atualmente no 4º período.
+Estou desenvolvendo minhas habilidades em programação e tecnologia, focando inicialmente em Python e banco de dados.
 
-<!--
-**gabrielhenriquecarneiro8-oss/gabrielhenriquecarneiro8-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tecnologias e conhecimentos
+* Python — Básico
+* SQL / MySQL — Básico
+* Lógica de programação
 
-Here are some ideas to get you started:
+## Formação
+* Análise e Desenvolvimento de Sistemas — UNINASSAU
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certificados
+* Python 3 — Mundo 1 (Curso em Vídeo)
+* Python 3 — Mundo 2 (Curso em Vídeo)
+* MySQL (Curso em Vídeo)
